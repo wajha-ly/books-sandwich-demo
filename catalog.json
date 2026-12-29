@@ -1,6 +1,6 @@
 {
  "store": "Books Sandwich — شطيرة الكتب",
- "note": "Demo catalog: 9 corners x 50 most famous books. All listings نفدت الكمية (out of stock), price 0/omitted. cover_type real = Open Library cover; illustrative = locally generated typographic cover.",
+ "note": "Demo catalog: 9 corners x 50 most famous books. All listings نفدت الكمية (out of stock), price 0/omitted. Covers load directly from Open Library (cover_url, -M size, lazy) — no local cover files except 12 illustrative typographic covers kept in assets/covers/. cover_type real = Open Library cover; illustrative = locally generated typographic cover.",
  "total": 450,
  "real_covers": 438,
  "illustrative_covers": 12,
@@ -20,7 +20,8 @@
      "source": "https://covers.openlibrary.org/b/id/14348537-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14348537-M.jpg"
     },
     {
      "title": "Jane Eyre",
@@ -32,7 +33,8 @@
      "source": "https://covers.openlibrary.org/b/id/8235363-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8235363-M.jpg"
     },
     {
      "title": "Wuthering Heights",
@@ -44,7 +46,8 @@
      "source": "https://covers.openlibrary.org/b/id/12818862-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12818862-M.jpg"
     },
     {
      "title": "Great Expectations",
@@ -56,7 +59,8 @@
      "source": "https://covers.openlibrary.org/b/id/13322313-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13322313-M.jpg"
     },
     {
      "title": "A Tale of Two Cities",
@@ -68,7 +72,8 @@
      "source": "https://covers.openlibrary.org/b/id/13301713-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13301713-M.jpg"
     },
     {
      "title": "Moby Dick",
@@ -80,7 +85,8 @@
      "source": "https://covers.openlibrary.org/b/id/10544254-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10544254-M.jpg"
     },
     {
      "title": "Crime and Punishment",
@@ -92,7 +98,8 @@
      "source": "https://covers.openlibrary.org/b/id/15183762-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15183762-M.jpg"
     },
     {
      "title": "The Brothers Karamazov",
@@ -104,7 +111,8 @@
      "source": "https://covers.openlibrary.org/b/id/15549512-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15549512-M.jpg"
     },
     {
      "title": "Anna Karenina",
@@ -116,7 +124,8 @@
      "source": "https://covers.openlibrary.org/b/id/15310602-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15310602-M.jpg"
     },
     {
      "title": "War and Peace",
@@ -128,7 +137,8 @@
      "source": "https://covers.openlibrary.org/b/id/12621906-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12621906-M.jpg"
     },
     {
      "title": "Madame Bovary",
@@ -140,7 +150,8 @@
      "source": "https://covers.openlibrary.org/b/id/12993424-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12993424-M.jpg"
     },
     {
      "title": "Les Miserables",
@@ -152,7 +163,8 @@
      "source": "https://covers.openlibrary.org/b/id/12721865-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12721865-M.jpg"
     },
     {
      "title": "The Count of Monte Cristo",
@@ -164,7 +176,8 @@
      "source": "https://covers.openlibrary.org/b/id/8851690-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8851690-M.jpg"
     },
     {
      "title": "Don Quixote",
@@ -176,7 +189,8 @@
      "source": "https://covers.openlibrary.org/b/id/12759312-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12759312-M.jpg"
     },
     {
      "title": "One Hundred Years of Solitude",
@@ -188,7 +202,8 @@
      "source": "https://covers.openlibrary.org/b/id/15332241-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15332241-M.jpg"
     },
     {
      "title": "Love in the Time of Cholera",
@@ -200,7 +215,8 @@
      "source": "https://covers.openlibrary.org/b/id/10518348-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10518348-M.jpg"
     },
     {
      "title": "The Great Gatsby",
@@ -212,7 +228,8 @@
      "source": "https://covers.openlibrary.org/b/id/10590366-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10590366-M.jpg"
     },
     {
      "title": "To Kill a Mockingbird",
@@ -224,7 +241,8 @@
      "source": "https://covers.openlibrary.org/b/id/14351077-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14351077-M.jpg"
     },
     {
      "title": "1984",
@@ -236,7 +254,8 @@
      "source": "https://covers.openlibrary.org/b/id/9267242-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9267242-M.jpg"
     },
     {
      "title": "Brave New World",
@@ -248,7 +267,8 @@
      "source": "https://covers.openlibrary.org/b/id/8231823-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8231823-M.jpg"
     },
     {
      "title": "The Catcher in the Rye",
@@ -260,7 +280,8 @@
      "source": "https://covers.openlibrary.org/b/id/9273490-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9273490-M.jpg"
     },
     {
      "title": "Lolita",
@@ -272,7 +293,8 @@
      "source": "https://covers.openlibrary.org/b/id/12984540-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12984540-M.jpg"
     },
     {
      "title": "Ulysses",
@@ -284,7 +306,8 @@
      "source": "https://covers.openlibrary.org/b/id/13136548-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13136548-M.jpg"
     },
     {
      "title": "Frankenstein",
@@ -296,7 +319,8 @@
      "source": "https://covers.openlibrary.org/b/id/12356249-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12356249-M.jpg"
     },
     {
      "title": "Dracula",
@@ -308,7 +332,8 @@
      "source": "https://covers.openlibrary.org/b/id/12216503-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
     },
     {
      "title": "The Picture of Dorian Gray",
@@ -320,7 +345,8 @@
      "source": "https://covers.openlibrary.org/b/id/14314858-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14314858-M.jpg"
     },
     {
      "title": "Heart of Darkness",
@@ -332,7 +358,8 @@
      "source": "https://covers.openlibrary.org/b/id/12307847-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12307847-M.jpg"
     },
     {
      "title": "The Stranger",
@@ -344,7 +371,8 @@
      "source": "https://covers.openlibrary.org/b/id/4124418-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4124418-M.jpg"
     },
     {
      "title": "The Trial",
@@ -356,7 +384,8 @@
      "source": "https://covers.openlibrary.org/b/id/14910748-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14910748-M.jpg"
     },
     {
      "title": "Mrs Dalloway",
@@ -368,7 +397,8 @@
      "source": "https://covers.openlibrary.org/b/id/6397580-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6397580-M.jpg"
     },
     {
      "title": "East of Eden",
@@ -380,7 +410,8 @@
      "source": "https://covers.openlibrary.org/b/id/11386937-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11386937-M.jpg"
     },
     {
      "title": "The Old Man and the Sea",
@@ -392,7 +423,8 @@
      "source": "https://covers.openlibrary.org/b/id/463307-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/463307-M.jpg"
     },
     {
      "title": "Midnight's Children",
@@ -404,7 +436,8 @@
      "source": "https://covers.openlibrary.org/b/id/8346713-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8346713-M.jpg"
     },
     {
      "title": "The God of Small Things",
@@ -416,7 +449,8 @@
      "source": "https://covers.openlibrary.org/b/id/10513792-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10513792-M.jpg"
     },
     {
      "title": "Beloved",
@@ -428,7 +462,8 @@
      "source": "https://covers.openlibrary.org/b/id/8261367-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8261367-M.jpg"
     },
     {
      "title": "The Alchemist",
@@ -440,7 +475,8 @@
      "source": "https://covers.openlibrary.org/b/id/11556106-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11556106-M.jpg"
     },
     {
      "title": "Norwegian Wood",
@@ -452,7 +488,8 @@
      "source": "https://covers.openlibrary.org/b/id/13613167-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13613167-M.jpg"
     },
     {
      "title": "Season of Migration to the North",
@@ -464,7 +501,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/novels/season-of-migration-to-the-north.jpg"
     },
     {
      "title": "Palace Walk",
@@ -476,7 +514,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/novels/palace-walk.jpg"
     },
     {
      "title": "Children of Gebelawi",
@@ -488,7 +527,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/novels/children-of-gebelawi.jpg"
     },
     {
      "title": "Men in the Sun",
@@ -500,7 +540,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/novels/men-in-the-sun.jpg"
     },
     {
      "title": "Cities of Salt",
@@ -512,7 +553,8 @@
      "source": "https://covers.openlibrary.org/b/id/4615935-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4615935-M.jpg"
     },
     {
      "title": "The Yacoubian Building",
@@ -524,7 +566,8 @@
      "source": "https://covers.openlibrary.org/b/id/1054711-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/1054711-M.jpg"
     },
     {
      "title": "A Thousand Splendid Suns",
@@ -536,7 +579,8 @@
      "source": "https://covers.openlibrary.org/b/id/8579790-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8579790-M.jpg"
     },
     {
      "title": "The Kite Runner",
@@ -548,7 +592,8 @@
      "source": "https://covers.openlibrary.org/b/id/14846827-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14846827-M.jpg"
     },
     {
      "title": "The Name of the Rose",
@@ -560,7 +605,8 @@
      "source": "https://covers.openlibrary.org/b/id/15023290-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15023290-M.jpg"
     },
     {
      "title": "Blindness",
@@ -572,7 +618,8 @@
      "source": "https://covers.openlibrary.org/b/id/115428-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/115428-M.jpg"
     },
     {
      "title": "The Shadow of the Wind",
@@ -584,7 +631,8 @@
      "source": "https://covers.openlibrary.org/b/id/1294255-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/1294255-M.jpg"
     },
     {
      "title": "Middlemarch",
@@ -596,7 +644,8 @@
      "source": "https://covers.openlibrary.org/b/id/252882-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/252882-M.jpg"
     },
     {
      "title": "The Lord of the Rings",
@@ -608,7 +657,8 @@
      "source": "https://covers.openlibrary.org/b/id/14625765-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14625765-M.jpg"
     }
    ]
   },
@@ -627,7 +677,8 @@
      "source": "https://covers.openlibrary.org/b/id/11695223-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11695223-M.jpg"
     },
     {
      "title": "Alice's Adventures in Wonderland",
@@ -639,7 +690,8 @@
      "source": "https://covers.openlibrary.org/b/id/10527843-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10527843-M.jpg"
     },
     {
      "title": "Through the Looking-Glass",
@@ -651,7 +703,8 @@
      "source": "https://covers.openlibrary.org/b/id/11272464-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11272464-M.jpg"
     },
     {
      "title": "Harry Potter and the Philosopher's Stone",
@@ -663,7 +716,8 @@
      "source": "https://covers.openlibrary.org/b/id/15155833-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15155833-M.jpg"
     },
     {
      "title": "Harry Potter and the Chamber of Secrets",
@@ -675,7 +729,8 @@
      "source": "https://covers.openlibrary.org/b/id/15158664-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15158664-M.jpg"
     },
     {
      "title": "Matilda",
@@ -687,7 +742,8 @@
      "source": "https://covers.openlibrary.org/b/id/12889769-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12889769-M.jpg"
     },
     {
      "title": "Charlie and the Chocolate Factory",
@@ -699,7 +755,8 @@
      "source": "https://covers.openlibrary.org/b/id/12459564-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12459564-M.jpg"
     },
     {
      "title": "The BFG",
@@ -711,7 +768,8 @@
      "source": "https://covers.openlibrary.org/b/id/9176033-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9176033-M.jpg"
     },
     {
      "title": "Charlotte's Web",
@@ -723,7 +781,8 @@
      "source": "https://covers.openlibrary.org/b/id/8461797-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8461797-M.jpg"
     },
     {
      "title": "Winnie-the-Pooh",
@@ -735,7 +794,8 @@
      "source": "https://covers.openlibrary.org/b/id/8610816-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8610816-M.jpg"
     },
     {
      "title": "Peter Pan",
@@ -747,7 +807,8 @@
      "source": "https://covers.openlibrary.org/b/id/8237052-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8237052-M.jpg"
     },
     {
      "title": "The Wind in the Willows",
@@ -759,7 +820,8 @@
      "source": "https://covers.openlibrary.org/b/id/13335427-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13335427-M.jpg"
     },
     {
      "title": "The Jungle Book",
@@ -771,7 +833,8 @@
      "source": "https://covers.openlibrary.org/b/id/3344204-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/3344204-M.jpg"
     },
     {
      "title": "Anne of Green Gables",
@@ -783,7 +846,8 @@
      "source": "https://covers.openlibrary.org/b/id/14641084-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14641084-M.jpg"
     },
     {
      "title": "Heidi",
@@ -795,7 +859,8 @@
      "source": "https://covers.openlibrary.org/b/id/2668686-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/2668686-M.jpg"
     },
     {
      "title": "The Adventures of Pinocchio",
@@ -807,7 +872,8 @@
      "source": "https://covers.openlibrary.org/b/id/6612758-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6612758-M.jpg"
     },
     {
      "title": "The Wonderful Wizard of Oz",
@@ -819,7 +885,8 @@
      "source": "https://covers.openlibrary.org/b/id/552443-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/552443-M.jpg"
     },
     {
      "title": "Where the Wild Things Are",
@@ -831,7 +898,8 @@
      "source": "https://covers.openlibrary.org/b/id/12720683-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12720683-M.jpg"
     },
     {
      "title": "The Very Hungry Caterpillar",
@@ -843,7 +911,8 @@
      "source": "https://covers.openlibrary.org/b/id/7835968-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7835968-M.jpg"
     },
     {
      "title": "Goodnight Moon",
@@ -855,7 +924,8 @@
      "source": "https://covers.openlibrary.org/b/id/35556-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/35556-M.jpg"
     },
     {
      "title": "The Gruffalo",
@@ -867,7 +937,8 @@
      "source": "https://covers.openlibrary.org/b/id/8561698-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8561698-M.jpg"
     },
     {
      "title": "A Bear Called Paddington",
@@ -879,7 +950,8 @@
      "source": "https://covers.openlibrary.org/b/id/6381303-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6381303-M.jpg"
     },
     {
      "title": "Madeline",
@@ -891,7 +963,8 @@
      "source": "https://covers.openlibrary.org/b/id/973931-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/973931-M.jpg"
     },
     {
      "title": "Corduroy",
@@ -903,7 +976,8 @@
      "source": "https://covers.openlibrary.org/b/id/1333207-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/1333207-M.jpg"
     },
     {
      "title": "The Cat in the Hat",
@@ -915,7 +989,8 @@
      "source": "https://covers.openlibrary.org/b/id/11342-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11342-M.jpg"
     },
     {
      "title": "Oh, the Places You'll Go!",
@@ -927,7 +1002,8 @@
      "source": "https://covers.openlibrary.org/b/id/5020952-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5020952-M.jpg"
     },
     {
      "title": "The Giving Tree",
@@ -939,7 +1015,8 @@
      "source": "https://covers.openlibrary.org/b/id/655727-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/655727-M.jpg"
     },
     {
      "title": "A Wrinkle in Time",
@@ -951,7 +1028,8 @@
      "source": "https://covers.openlibrary.org/b/id/8709146-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8709146-M.jpg"
     },
     {
      "title": "The Lion, the Witch and the Wardrobe",
@@ -963,7 +1041,8 @@
      "source": "https://covers.openlibrary.org/b/id/8441376-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8441376-M.jpg"
     },
     {
      "title": "The Lightning Thief",
@@ -975,7 +1054,8 @@
      "source": "https://covers.openlibrary.org/b/id/7239831-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7239831-M.jpg"
     },
     {
      "title": "Artemis Fowl",
@@ -987,7 +1067,8 @@
      "source": "https://covers.openlibrary.org/b/id/10212689-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10212689-M.jpg"
     },
     {
      "title": "Eragon",
@@ -999,7 +1080,8 @@
      "source": "https://covers.openlibrary.org/b/id/13921600-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13921600-M.jpg"
     },
     {
      "title": "Holes",
@@ -1011,7 +1093,8 @@
      "source": "https://covers.openlibrary.org/b/id/19797-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/19797-M.jpg"
     },
     {
      "title": "Wonder",
@@ -1023,7 +1106,8 @@
      "source": "https://covers.openlibrary.org/b/id/8223160-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8223160-M.jpg"
     },
     {
      "title": "The Giver",
@@ -1035,7 +1119,8 @@
      "source": "https://covers.openlibrary.org/b/id/8352502-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8352502-M.jpg"
     },
     {
      "title": "Bridge to Terabithia",
@@ -1047,7 +1132,8 @@
      "source": "https://covers.openlibrary.org/b/id/12627341-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12627341-M.jpg"
     },
     {
      "title": "The Tale of Peter Rabbit",
@@ -1059,7 +1145,8 @@
      "source": "https://covers.openlibrary.org/b/id/2557658-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/2557658-M.jpg"
     },
     {
      "title": "Curious George",
@@ -1071,7 +1158,8 @@
      "source": "https://covers.openlibrary.org/b/id/6482322-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6482322-M.jpg"
     },
     {
      "title": "The Rainbow Fish",
@@ -1083,7 +1171,8 @@
      "source": "https://covers.openlibrary.org/b/id/9817778-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9817778-M.jpg"
     },
     {
      "title": "Elmer",
@@ -1095,7 +1184,8 @@
      "source": "https://covers.openlibrary.org/b/id/430501-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/430501-M.jpg"
     },
     {
      "title": "We're Going on a Bear Hunt",
@@ -1107,7 +1197,8 @@
      "source": "https://covers.openlibrary.org/b/id/433694-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/433694-M.jpg"
     },
     {
      "title": "Room on the Broom",
@@ -1119,7 +1210,8 @@
      "source": "https://covers.openlibrary.org/b/id/10839950-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10839950-M.jpg"
     },
     {
      "title": "How to Train Your Dragon",
@@ -1131,7 +1223,8 @@
      "source": "https://covers.openlibrary.org/b/id/190086-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/190086-M.jpg"
     },
     {
      "title": "Diary of a Wimpy Kid",
@@ -1143,7 +1236,8 @@
      "source": "https://covers.openlibrary.org/b/id/14376136-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14376136-M.jpg"
     },
     {
      "title": "The Wild Robot",
@@ -1155,7 +1249,8 @@
      "source": "https://covers.openlibrary.org/b/id/7443301-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7443301-M.jpg"
     },
     {
      "title": "Pax",
@@ -1167,7 +1262,8 @@
      "source": "https://covers.openlibrary.org/b/id/7442551-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7442551-M.jpg"
     },
     {
      "title": "The Hobbit",
@@ -1179,7 +1275,8 @@
      "source": "https://covers.openlibrary.org/b/id/14627509-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14627509-M.jpg"
     },
     {
      "title": "Treasure Island",
@@ -1191,7 +1288,8 @@
      "source": "https://covers.openlibrary.org/b/id/13859660-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13859660-M.jpg"
     },
     {
      "title": "Robinson Crusoe",
@@ -1203,7 +1301,8 @@
      "source": "https://covers.openlibrary.org/b/id/368541-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/368541-M.jpg"
     },
     {
      "title": "Little Women",
@@ -1215,7 +1314,8 @@
      "source": "https://covers.openlibrary.org/b/id/8775559-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
     }
    ]
   },
@@ -1234,7 +1334,8 @@
      "source": "https://covers.openlibrary.org/b/id/14409178-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14409178-M.jpg"
     },
     {
      "title": "Apology",
@@ -1246,7 +1347,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/philosophy/apology.jpg"
     },
     {
      "title": "Nicomachean Ethics",
@@ -1258,7 +1360,8 @@
      "source": "https://covers.openlibrary.org/b/id/12593945-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12593945-M.jpg"
     },
     {
      "title": "Politics",
@@ -1270,7 +1373,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/philosophy/politics.jpg"
     },
     {
      "title": "Meditations",
@@ -1282,7 +1386,8 @@
      "source": "https://covers.openlibrary.org/b/id/13202688-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13202688-M.jpg"
     },
     {
      "title": "Discourses",
@@ -1294,7 +1399,8 @@
      "source": "https://covers.openlibrary.org/b/id/6034053-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6034053-M.jpg"
     },
     {
      "title": "Letters from a Stoic",
@@ -1306,7 +1412,8 @@
      "source": "https://covers.openlibrary.org/b/id/103759-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/103759-M.jpg"
     },
     {
      "title": "Leviathan",
@@ -1318,7 +1425,8 @@
      "source": "https://covers.openlibrary.org/b/id/6525465-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6525465-M.jpg"
     },
     {
      "title": "Two Treatises of Government",
@@ -1330,7 +1438,8 @@
      "source": "https://covers.openlibrary.org/b/id/8210287-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8210287-M.jpg"
     },
     {
      "title": "Discourse on the Method",
@@ -1342,7 +1451,8 @@
      "source": "https://covers.openlibrary.org/b/id/662305-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/662305-M.jpg"
     },
     {
      "title": "Ethics",
@@ -1354,7 +1464,8 @@
      "source": "https://covers.openlibrary.org/b/id/103390-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/103390-M.jpg"
     },
     {
      "title": "A Treatise of Human Nature",
@@ -1366,7 +1477,8 @@
      "source": "https://covers.openlibrary.org/b/id/8242787-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8242787-M.jpg"
     },
     {
      "title": "Critique of Pure Reason",
@@ -1378,7 +1490,8 @@
      "source": "https://covers.openlibrary.org/b/id/8462052-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8462052-M.jpg"
     },
     {
      "title": "Groundwork of the Metaphysics of Morals",
@@ -1390,7 +1503,8 @@
      "source": "https://covers.openlibrary.org/b/id/350500-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/350500-M.jpg"
     },
     {
      "title": "Phenomenology of Spirit",
@@ -1402,7 +1516,8 @@
      "source": "https://covers.openlibrary.org/b/id/121016-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/121016-M.jpg"
     },
     {
      "title": "The World as Will and Representation",
@@ -1414,7 +1529,8 @@
      "source": "https://covers.openlibrary.org/b/id/8823973-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8823973-M.jpg"
     },
     {
      "title": "Fear and Trembling",
@@ -1426,7 +1542,8 @@
      "source": "https://covers.openlibrary.org/b/id/7282015-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7282015-M.jpg"
     },
     {
      "title": "On Liberty",
@@ -1438,7 +1555,8 @@
      "source": "https://covers.openlibrary.org/b/id/966821-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/966821-M.jpg"
     },
     {
      "title": "Utilitarianism",
@@ -1450,7 +1568,8 @@
      "source": "https://covers.openlibrary.org/b/id/675806-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/675806-M.jpg"
     },
     {
      "title": "The Communist Manifesto",
@@ -1462,7 +1581,8 @@
      "source": "https://covers.openlibrary.org/b/id/11600600-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11600600-M.jpg"
     },
     {
      "title": "Beyond Good and Evil",
@@ -1474,7 +1594,8 @@
      "source": "https://covers.openlibrary.org/b/id/14444933-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14444933-M.jpg"
     },
     {
      "title": "Thus Spoke Zarathustra",
@@ -1486,7 +1607,8 @@
      "source": "https://covers.openlibrary.org/b/id/14110855-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14110855-M.jpg"
     },
     {
      "title": "On the Genealogy of Morality",
@@ -1498,7 +1620,8 @@
      "source": "https://covers.openlibrary.org/b/id/15157779-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15157779-M.jpg"
     },
     {
      "title": "Being and Time",
@@ -1510,7 +1633,8 @@
      "source": "https://covers.openlibrary.org/b/id/8072802-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8072802-M.jpg"
     },
     {
      "title": "Being and Nothingness",
@@ -1522,7 +1646,8 @@
      "source": "https://covers.openlibrary.org/b/id/140112-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/140112-M.jpg"
     },
     {
      "title": "The Myth of Sisyphus",
@@ -1534,7 +1659,8 @@
      "source": "https://covers.openlibrary.org/b/id/12726570-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12726570-M.jpg"
     },
     {
      "title": "The Rebel",
@@ -1546,7 +1672,8 @@
      "source": "https://covers.openlibrary.org/b/id/14913446-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14913446-M.jpg"
     },
     {
      "title": "Tractatus Logico-Philosophicus",
@@ -1558,7 +1685,8 @@
      "source": "https://covers.openlibrary.org/b/id/5415771-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5415771-M.jpg"
     },
     {
      "title": "Philosophical Investigations",
@@ -1570,7 +1698,8 @@
      "source": "https://covers.openlibrary.org/b/id/10680791-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10680791-M.jpg"
     },
     {
      "title": "A Theory of Justice",
@@ -1582,7 +1711,8 @@
      "source": "https://covers.openlibrary.org/b/id/4516035-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4516035-M.jpg"
     },
     {
      "title": "The Structure of Scientific Revolutions",
@@ -1594,7 +1724,8 @@
      "source": "https://covers.openlibrary.org/b/id/6566386-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6566386-M.jpg"
     },
     {
      "title": "Discipline and Punish",
@@ -1606,7 +1737,8 @@
      "source": "https://covers.openlibrary.org/b/id/5539160-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5539160-M.jpg"
     },
     {
      "title": "Simulacra and Simulation",
@@ -1618,7 +1750,8 @@
      "source": "https://covers.openlibrary.org/b/id/307858-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/307858-M.jpg"
     },
     {
      "title": "The Art of War",
@@ -1630,7 +1763,8 @@
      "source": "https://covers.openlibrary.org/b/id/4849549-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4849549-M.jpg"
     },
     {
      "title": "The Prince",
@@ -1642,7 +1776,8 @@
      "source": "https://covers.openlibrary.org/b/id/13345917-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13345917-M.jpg"
     },
     {
      "title": "Utopia",
@@ -1654,7 +1789,8 @@
      "source": "https://covers.openlibrary.org/b/id/7222976-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7222976-M.jpg"
     },
     {
      "title": "Candide",
@@ -1666,7 +1802,8 @@
      "source": "https://covers.openlibrary.org/b/id/12736044-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12736044-M.jpg"
     },
     {
      "title": "The Social Contract",
@@ -1678,7 +1815,8 @@
      "source": "https://covers.openlibrary.org/b/id/15217301-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15217301-M.jpg"
     },
     {
      "title": "The Incoherence of the Philosophers",
@@ -1690,7 +1828,8 @@
      "source": "https://covers.openlibrary.org/b/id/639948-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/639948-M.jpg"
     },
     {
      "title": "Hayy ibn Yaqzan",
@@ -1702,7 +1841,8 @@
      "source": "https://covers.openlibrary.org/b/id/11466110-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11466110-M.jpg"
     },
     {
      "title": "Walden",
@@ -1714,7 +1854,8 @@
      "source": "https://covers.openlibrary.org/b/id/11248037-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11248037-M.jpg"
     },
     {
      "title": "Pragmatism",
@@ -1726,7 +1867,8 @@
      "source": "https://covers.openlibrary.org/b/id/705323-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/705323-M.jpg"
     },
     {
      "title": "The Open Society and Its Enemies",
@@ -1738,7 +1880,8 @@
      "source": "https://covers.openlibrary.org/b/id/997827-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/997827-M.jpg"
     },
     {
      "title": "The Second Sex",
@@ -1750,7 +1893,8 @@
      "source": "https://covers.openlibrary.org/b/id/1356133-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/1356133-M.jpg"
     },
     {
      "title": "Gender Trouble",
@@ -1762,7 +1906,8 @@
      "source": "https://covers.openlibrary.org/b/id/10074209-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10074209-M.jpg"
     },
     {
      "title": "Orientalism",
@@ -1774,7 +1919,8 @@
      "source": "https://covers.openlibrary.org/b/id/254331-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/254331-M.jpg"
     },
     {
      "title": "The Wretched of the Earth",
@@ -1786,7 +1932,8 @@
      "source": "https://covers.openlibrary.org/b/id/10681366-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10681366-M.jpg"
     },
     {
      "title": "The Muqaddimah",
@@ -1798,7 +1945,8 @@
      "source": "https://covers.openlibrary.org/b/id/440215-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/440215-M.jpg"
     },
     {
      "title": "The Consolation of Philosophy",
@@ -1810,7 +1958,8 @@
      "source": "https://covers.openlibrary.org/b/id/15264490-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15264490-M.jpg"
     },
     {
      "title": "An Enquiry Concerning Human Understanding",
@@ -1822,7 +1971,8 @@
      "source": "https://covers.openlibrary.org/b/id/314112-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/314112-M.jpg"
     }
    ]
   },
@@ -1841,7 +1991,8 @@
      "source": "https://covers.openlibrary.org/b/id/14546467-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14546467-M.jpg"
     },
     {
      "title": "The Odyssey",
@@ -1853,7 +2004,8 @@
      "source": "https://covers.openlibrary.org/b/id/12474938-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12474938-M.jpg"
     },
     {
      "title": "The Aeneid",
@@ -1865,7 +2017,8 @@
      "source": "https://covers.openlibrary.org/b/id/11876144-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11876144-M.jpg"
     },
     {
      "title": "The Divine Comedy",
@@ -1877,7 +2030,8 @@
      "source": "https://covers.openlibrary.org/b/id/1860334-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/1860334-M.jpg"
     },
     {
      "title": "The Canterbury Tales",
@@ -1889,7 +2043,8 @@
      "source": "https://covers.openlibrary.org/b/id/5767180-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5767180-M.jpg"
     },
     {
      "title": "The Sonnets",
@@ -1901,7 +2056,8 @@
      "source": "https://covers.openlibrary.org/b/id/8222090-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8222090-M.jpg"
     },
     {
      "title": "Paradise Lost",
@@ -1913,7 +2069,8 @@
      "source": "https://covers.openlibrary.org/b/id/5992814-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5992814-M.jpg"
     },
     {
      "title": "Songs of Innocence and of Experience",
@@ -1925,7 +2082,8 @@
      "source": "https://covers.openlibrary.org/b/id/441955-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/441955-M.jpg"
     },
     {
      "title": "Lyrical Ballads",
@@ -1937,7 +2095,8 @@
      "source": "https://covers.openlibrary.org/b/id/8246253-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8246253-M.jpg"
     },
     {
      "title": "Leaves of Grass",
@@ -1949,7 +2108,8 @@
      "source": "https://covers.openlibrary.org/b/id/9000447-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9000447-M.jpg"
     },
     {
      "title": "The Poems of Emily Dickinson",
@@ -1961,7 +2121,8 @@
      "source": "https://covers.openlibrary.org/b/id/8236924-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8236924-M.jpg"
     },
     {
      "title": "The Waste Land",
@@ -1973,7 +2134,8 @@
      "source": "https://covers.openlibrary.org/b/id/115288-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/115288-M.jpg"
     },
     {
      "title": "Four Quartets",
@@ -1985,7 +2147,8 @@
      "source": "https://covers.openlibrary.org/b/id/7008600-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7008600-M.jpg"
     },
     {
      "title": "Ariel",
@@ -1997,7 +2160,8 @@
      "source": "https://covers.openlibrary.org/b/id/33279-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/33279-M.jpg"
     },
     {
      "title": "Howl",
@@ -2009,7 +2173,8 @@
      "source": "https://covers.openlibrary.org/b/id/662901-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/662901-M.jpg"
     },
     {
      "title": "The Prophet",
@@ -2021,7 +2186,8 @@
      "source": "https://covers.openlibrary.org/b/id/418324-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/418324-M.jpg"
     },
     {
      "title": "The Essential Rumi",
@@ -2033,7 +2199,8 @@
      "source": "https://covers.openlibrary.org/b/id/10721468-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10721468-M.jpg"
     },
     {
      "title": "The Divan of Hafez",
@@ -2045,7 +2212,8 @@
      "source": "https://covers.openlibrary.org/b/id/11620972-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11620972-M.jpg"
     },
     {
      "title": "Rubaiyat of Omar Khayyam",
@@ -2057,7 +2225,8 @@
      "source": "https://covers.openlibrary.org/b/id/182302-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/182302-M.jpg"
     },
     {
      "title": "Twenty Love Poems and a Song of Despair",
@@ -2069,7 +2238,8 @@
      "source": "https://covers.openlibrary.org/b/id/13642179-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13642179-M.jpg"
     },
     {
      "title": "Canto General",
@@ -2081,7 +2251,8 @@
      "source": "https://covers.openlibrary.org/b/id/4909630-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4909630-M.jpg"
     },
     {
      "title": "Selected Poems of Federico Garcia Lorca",
@@ -2093,7 +2264,8 @@
      "source": "https://covers.openlibrary.org/b/id/597849-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/597849-M.jpg"
     },
     {
      "title": "Duino Elegies",
@@ -2105,7 +2277,8 @@
      "source": "https://covers.openlibrary.org/b/id/394918-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/394918-M.jpg"
     },
     {
      "title": "The Flowers of Evil",
@@ -2117,7 +2290,8 @@
      "source": "https://covers.openlibrary.org/b/id/597813-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/597813-M.jpg"
     },
     {
      "title": "Illuminations",
@@ -2129,7 +2303,8 @@
      "source": "https://covers.openlibrary.org/b/id/991720-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/991720-M.jpg"
     },
     {
      "title": "Selected Poems of Mahmoud Darwish",
@@ -2141,7 +2316,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/poetry/selected-poems-of-mahmoud-darwish.jpg"
     },
     {
      "title": "Unfortunately, It Was Paradise",
@@ -2153,7 +2329,8 @@
      "source": "https://covers.openlibrary.org/b/id/5312373-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5312373-M.jpg"
     },
     {
      "title": "Adonis: Selected Poems",
@@ -2165,7 +2342,8 @@
      "source": "https://covers.openlibrary.org/b/id/8774996-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8774996-M.jpg"
     },
     {
      "title": "Arabian Love Poems",
@@ -2177,7 +2355,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/poetry/arabian-love-poems.jpg"
     },
     {
      "title": "Diwan al-Mutanabbi",
@@ -2189,7 +2368,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/poetry/diwan-al-mutanabbi.jpg"
     },
     {
      "title": "The Muallaqat",
@@ -2201,7 +2381,8 @@
      "source": "https://covers.openlibrary.org/b/id/13199711-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13199711-M.jpg"
     },
     {
      "title": "Requiem",
@@ -2213,7 +2394,8 @@
      "source": "https://covers.openlibrary.org/b/id/8822300-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8822300-M.jpg"
     },
     {
      "title": "View with a Grain of Sand",
@@ -2225,7 +2407,8 @@
      "source": "https://covers.openlibrary.org/b/id/115182-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/115182-M.jpg"
     },
     {
      "title": "Opened Ground",
@@ -2237,7 +2420,8 @@
      "source": "https://covers.openlibrary.org/b/id/223342-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/223342-M.jpg"
     },
     {
      "title": "Omeros",
@@ -2249,7 +2433,8 @@
      "source": "https://covers.openlibrary.org/b/id/4031232-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4031232-M.jpg"
     },
     {
      "title": "The Collected Poems of Langston Hughes",
@@ -2261,7 +2446,8 @@
      "source": "https://covers.openlibrary.org/b/id/10515155-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10515155-M.jpg"
     },
     {
      "title": "And Still I Rise",
@@ -2273,7 +2459,8 @@
      "source": "https://covers.openlibrary.org/b/id/253674-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/253674-M.jpg"
     },
     {
      "title": "Devotions",
@@ -2285,7 +2472,8 @@
      "source": "https://covers.openlibrary.org/b/id/10326261-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10326261-M.jpg"
     },
     {
      "title": "Milk and Honey",
@@ -2297,7 +2485,8 @@
      "source": "https://covers.openlibrary.org/b/id/8743595-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8743595-M.jpg"
     },
     {
      "title": "Night Sky with Exit Wounds",
@@ -2309,7 +2498,8 @@
      "source": "https://covers.openlibrary.org/b/id/10312542-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10312542-M.jpg"
     },
     {
      "title": "Gitanjali",
@@ -2321,7 +2511,8 @@
      "source": "https://covers.openlibrary.org/b/id/8246100-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8246100-M.jpg"
     },
     {
      "title": "The Narrow Road to the Deep North",
@@ -2333,7 +2524,8 @@
      "source": "https://covers.openlibrary.org/b/id/6543070-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6543070-M.jpg"
     },
     {
      "title": "Where the Sidewalk Ends",
@@ -2345,7 +2537,8 @@
      "source": "https://covers.openlibrary.org/b/id/2270510-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/2270510-M.jpg"
     },
     {
      "title": "The Complete Poems of John Keats",
@@ -2357,7 +2550,8 @@
      "source": "https://covers.openlibrary.org/b/id/419420-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/419420-M.jpg"
     },
     {
      "title": "The Complete Poems of Percy Bysshe Shelley",
@@ -2369,7 +2563,8 @@
      "source": "https://covers.openlibrary.org/b/id/419422-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/419422-M.jpg"
     },
     {
      "title": "Poems of William Butler Yeats",
@@ -2381,7 +2576,8 @@
      "source": "https://covers.openlibrary.org/b/id/587014-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/587014-M.jpg"
     },
     {
      "title": "The Collected Poems of Sylvia Plath",
@@ -2393,7 +2589,8 @@
      "source": "https://covers.openlibrary.org/b/id/11387588-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11387588-M.jpg"
     },
     {
      "title": "Selected Poems of Paul Celan",
@@ -2405,7 +2602,8 @@
      "source": "https://covers.openlibrary.org/b/id/247606-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/247606-M.jpg"
     },
     {
      "title": "Forugh Farrokhzad: Sin",
@@ -2417,7 +2615,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/poetry/forugh-farrokhzad-sin.jpg"
     },
     {
      "title": "The Poetry of Pablo Neruda",
@@ -2429,7 +2628,8 @@
      "source": "https://covers.openlibrary.org/b/id/223650-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/223650-M.jpg"
     }
    ]
   },
@@ -2448,7 +2648,8 @@
      "source": "https://covers.openlibrary.org/b/id/6909537-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6909537-M.jpg"
     },
     {
      "title": "History of the Peloponnesian War",
@@ -2460,7 +2661,8 @@
      "source": "https://covers.openlibrary.org/b/id/5641196-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5641196-M.jpg"
     },
     {
      "title": "The History of the Decline and Fall of the Roman Empire",
@@ -2472,7 +2674,8 @@
      "source": "https://covers.openlibrary.org/b/id/5978577-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5978577-M.jpg"
     },
     {
      "title": "Guns, Germs, and Steel",
@@ -2484,7 +2687,8 @@
      "source": "https://covers.openlibrary.org/b/id/7884018-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7884018-M.jpg"
     },
     {
      "title": "Sapiens",
@@ -2496,7 +2700,8 @@
      "source": "https://covers.openlibrary.org/b/id/8634250-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8634250-M.jpg"
     },
     {
      "title": "A People's History of the United States",
@@ -2508,7 +2713,8 @@
      "source": "https://covers.openlibrary.org/b/id/10592817-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10592817-M.jpg"
     },
     {
      "title": "SPQR",
@@ -2520,7 +2726,8 @@
      "source": "https://covers.openlibrary.org/b/id/7418788-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7418788-M.jpg"
     },
     {
      "title": "The Silk Roads",
@@ -2532,7 +2739,8 @@
      "source": "https://covers.openlibrary.org/b/id/8963642-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8963642-M.jpg"
     },
     {
      "title": "The Second World War",
@@ -2544,7 +2752,8 @@
      "source": "https://covers.openlibrary.org/b/id/7347623-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7347623-M.jpg"
     },
     {
      "title": "The Rise and Fall of the Third Reich",
@@ -2556,7 +2765,8 @@
      "source": "https://covers.openlibrary.org/b/id/6558536-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6558536-M.jpg"
     },
     {
      "title": "Stalingrad",
@@ -2568,7 +2778,8 @@
      "source": "https://covers.openlibrary.org/b/id/100606-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/100606-M.jpg"
     },
     {
      "title": "The Guns of August",
@@ -2580,7 +2791,8 @@
      "source": "https://covers.openlibrary.org/b/id/6616967-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6616967-M.jpg"
     },
     {
      "title": "A Distant Mirror",
@@ -2592,7 +2804,8 @@
      "source": "https://covers.openlibrary.org/b/id/5071195-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5071195-M.jpg"
     },
     {
      "title": "Postwar",
@@ -2604,7 +2817,8 @@
      "source": "https://covers.openlibrary.org/b/id/111385-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/111385-M.jpg"
     },
     {
      "title": "The Cold War",
@@ -2616,7 +2830,8 @@
      "source": "https://covers.openlibrary.org/b/id/9293787-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9293787-M.jpg"
     },
     {
      "title": "The Vietnam War",
@@ -2628,7 +2843,8 @@
      "source": "https://covers.openlibrary.org/b/id/11271725-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11271725-M.jpg"
     },
     {
      "title": "A History of the Modern Middle East",
@@ -2640,7 +2856,8 @@
      "source": "https://covers.openlibrary.org/b/id/12653233-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12653233-M.jpg"
     },
     {
      "title": "The Arabs",
@@ -2652,7 +2869,8 @@
      "source": "https://covers.openlibrary.org/b/id/12623265-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12623265-M.jpg"
     },
     {
      "title": "A Peace to End All Peace",
@@ -2664,7 +2882,8 @@
      "source": "https://covers.openlibrary.org/b/id/580826-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/580826-M.jpg"
     },
     {
      "title": "1491",
@@ -2676,7 +2895,8 @@
      "source": "https://covers.openlibrary.org/b/id/803118-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/803118-M.jpg"
     },
     {
      "title": "The Wright Brothers",
@@ -2688,7 +2908,8 @@
      "source": "https://covers.openlibrary.org/b/id/7317364-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7317364-M.jpg"
     },
     {
      "title": "Alexander Hamilton",
@@ -2700,7 +2921,8 @@
      "source": "https://covers.openlibrary.org/b/id/8261375-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8261375-M.jpg"
     },
     {
      "title": "Team of Rivals",
@@ -2712,7 +2934,8 @@
      "source": "https://covers.openlibrary.org/b/id/9286949-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9286949-M.jpg"
     },
     {
      "title": "The Warmth of Other Suns",
@@ -2724,7 +2947,8 @@
      "source": "https://covers.openlibrary.org/b/id/10129368-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10129368-M.jpg"
     },
     {
      "title": "Bury My Heart at Wounded Knee",
@@ -2736,7 +2960,8 @@
      "source": "https://covers.openlibrary.org/b/id/12917727-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12917727-M.jpg"
     },
     {
      "title": "The Diary of a Young Girl",
@@ -2748,7 +2973,8 @@
      "source": "https://covers.openlibrary.org/b/id/13526331-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13526331-M.jpg"
     },
     {
      "title": "Night",
@@ -2760,7 +2986,8 @@
      "source": "https://covers.openlibrary.org/b/id/10791249-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10791249-M.jpg"
     },
     {
      "title": "The Gulag Archipelago",
@@ -2772,7 +2999,8 @@
      "source": "https://covers.openlibrary.org/b/id/15369912-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15369912-M.jpg"
     },
     {
      "title": "Imagined Communities",
@@ -2784,7 +3012,8 @@
      "source": "https://covers.openlibrary.org/b/id/652236-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/652236-M.jpg"
     },
     {
      "title": "The Clash of Civilizations",
@@ -2796,7 +3025,8 @@
      "source": "https://covers.openlibrary.org/b/id/472725-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/472725-M.jpg"
     },
     {
      "title": "Why Nations Fail",
@@ -2808,7 +3038,8 @@
      "source": "https://covers.openlibrary.org/b/id/7253519-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7253519-M.jpg"
     },
     {
      "title": "A History of the Arab Peoples",
@@ -2820,7 +3051,8 @@
      "source": "https://covers.openlibrary.org/b/id/8154389-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8154389-M.jpg"
     },
     {
      "title": "Empires of the Sea",
@@ -2832,7 +3064,8 @@
      "source": "https://covers.openlibrary.org/b/id/2733835-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/2733835-M.jpg"
     },
     {
      "title": "1453",
@@ -2844,7 +3077,8 @@
      "source": "https://covers.openlibrary.org/b/id/749732-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/749732-M.jpg"
     },
     {
      "title": "The Age of Revolution",
@@ -2856,7 +3090,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/history/the-age-of-revolution.jpg"
     },
     {
      "title": "The Ascent of Money",
@@ -2868,7 +3103,8 @@
      "source": "https://covers.openlibrary.org/b/id/6327852-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6327852-M.jpg"
     },
     {
      "title": "Civilization",
@@ -2880,7 +3116,8 @@
      "source": "https://covers.openlibrary.org/b/id/7117712-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7117712-M.jpg"
     },
     {
      "title": "The Pity of War",
@@ -2892,7 +3129,8 @@
      "source": "https://covers.openlibrary.org/b/id/12735931-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12735931-M.jpg"
     },
     {
      "title": "The Story of Civilization",
@@ -2904,7 +3142,8 @@
      "source": "https://covers.openlibrary.org/b/id/463315-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/463315-M.jpg"
     },
     {
      "title": "The Crusades",
@@ -2916,7 +3155,8 @@
      "source": "https://covers.openlibrary.org/b/id/6298628-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6298628-M.jpg"
     },
     {
      "title": "Jerusalem",
@@ -2928,7 +3168,8 @@
      "source": "https://covers.openlibrary.org/b/id/6941204-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6941204-M.jpg"
     },
     {
      "title": "Catherine the Great",
@@ -2940,7 +3181,8 @@
      "source": "https://covers.openlibrary.org/b/id/6967389-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6967389-M.jpg"
     },
     {
      "title": "Peter the Great",
@@ -2952,7 +3194,8 @@
      "source": "https://covers.openlibrary.org/b/id/206952-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/206952-M.jpg"
     },
     {
      "title": "The Making of the Atomic Bomb",
@@ -2964,7 +3207,8 @@
      "source": "https://covers.openlibrary.org/b/id/6919988-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6919988-M.jpg"
     },
     {
      "title": "The Splendid and the Vile",
@@ -2976,7 +3220,8 @@
      "source": "https://covers.openlibrary.org/b/id/9293917-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9293917-M.jpg"
     },
     {
      "title": "The Devil in the White City",
@@ -2988,7 +3233,8 @@
      "source": "https://covers.openlibrary.org/b/id/541027-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/541027-M.jpg"
     },
     {
      "title": "Killers of the Flower Moon",
@@ -3000,7 +3246,8 @@
      "source": "https://covers.openlibrary.org/b/id/8055064-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8055064-M.jpg"
     },
     {
      "title": "The Immortal Life of Henrietta Lacks",
@@ -3012,7 +3259,8 @@
      "source": "https://covers.openlibrary.org/b/id/8364866-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8364866-M.jpg"
     },
     {
      "title": "The Habsburgs",
@@ -3024,7 +3272,8 @@
      "source": "https://covers.openlibrary.org/b/id/10449346-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10449346-M.jpg"
     },
     {
      "title": "The Ottomans",
@@ -3036,7 +3285,8 @@
      "source": "https://covers.openlibrary.org/b/id/12364491-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12364491-M.jpg"
     }
    ]
   },
@@ -3055,7 +3305,8 @@
      "source": "https://covers.openlibrary.org/b/id/10432365-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10432365-M.jpg"
     },
     {
      "title": "The Universe in a Nutshell",
@@ -3067,7 +3318,8 @@
      "source": "https://covers.openlibrary.org/b/id/8673699-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8673699-M.jpg"
     },
     {
      "title": "Cosmos",
@@ -3079,7 +3331,8 @@
      "source": "https://covers.openlibrary.org/b/id/8283901-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8283901-M.jpg"
     },
     {
      "title": "Pale Blue Dot",
@@ -3091,7 +3344,8 @@
      "source": "https://covers.openlibrary.org/b/id/14417175-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14417175-M.jpg"
     },
     {
      "title": "The Demon-Haunted World",
@@ -3103,7 +3357,8 @@
      "source": "https://covers.openlibrary.org/b/id/13129044-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13129044-M.jpg"
     },
     {
      "title": "On the Origin of Species",
@@ -3115,7 +3370,8 @@
      "source": "https://covers.openlibrary.org/b/id/7153600-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7153600-M.jpg"
     },
     {
      "title": "The Descent of Man",
@@ -3127,7 +3383,8 @@
      "source": "https://covers.openlibrary.org/b/id/5634198-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5634198-M.jpg"
     },
     {
      "title": "The Selfish Gene",
@@ -3139,7 +3396,8 @@
      "source": "https://covers.openlibrary.org/b/id/133936-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/133936-M.jpg"
     },
     {
      "title": "The Blind Watchmaker",
@@ -3151,7 +3409,8 @@
      "source": "https://covers.openlibrary.org/b/id/95763-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/95763-M.jpg"
     },
     {
      "title": "The Gene",
@@ -3163,7 +3422,8 @@
      "source": "https://covers.openlibrary.org/b/id/11320163-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11320163-M.jpg"
     },
     {
      "title": "The Emperor of All Maladies",
@@ -3175,7 +3435,8 @@
      "source": "https://covers.openlibrary.org/b/id/11320203-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11320203-M.jpg"
     },
     {
      "title": "The Body",
@@ -3187,7 +3448,8 @@
      "source": "https://covers.openlibrary.org/b/id/12722746-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12722746-M.jpg"
     },
     {
      "title": "A Short History of Nearly Everything",
@@ -3199,7 +3461,8 @@
      "source": "https://covers.openlibrary.org/b/id/12725620-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12725620-M.jpg"
     },
     {
      "title": "Astrophysics for People in a Hurry",
@@ -3211,7 +3474,8 @@
      "source": "https://covers.openlibrary.org/b/id/7984709-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7984709-M.jpg"
     },
     {
      "title": "Seven Brief Lessons on Physics",
@@ -3223,7 +3487,8 @@
      "source": "Generated locally (typographic, illustrative — no usable Open Library cover found)",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "assets/covers/science/seven-brief-lessons-on-physics.jpg"
     },
     {
      "title": "The Order of Time",
@@ -3235,7 +3500,8 @@
      "source": "https://covers.openlibrary.org/b/id/12371504-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12371504-M.jpg"
     },
     {
      "title": "The Elegant Universe",
@@ -3247,7 +3513,8 @@
      "source": "https://covers.openlibrary.org/b/id/1007630-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/1007630-M.jpg"
     },
     {
      "title": "The Fabric of the Cosmos",
@@ -3259,7 +3526,8 @@
      "source": "https://covers.openlibrary.org/b/id/6650337-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6650337-M.jpg"
     },
     {
      "title": "A Universe from Nothing",
@@ -3271,7 +3539,8 @@
      "source": "https://covers.openlibrary.org/b/id/9454845-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9454845-M.jpg"
     },
     {
      "title": "The Grand Design",
@@ -3283,7 +3552,8 @@
      "source": "https://covers.openlibrary.org/b/id/6565532-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6565532-M.jpg"
     },
     {
      "title": "The Double Helix",
@@ -3295,7 +3565,8 @@
      "source": "https://covers.openlibrary.org/b/id/4613920-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4613920-M.jpg"
     },
     {
      "title": "What Is Life?",
@@ -3307,7 +3578,8 @@
      "source": "https://covers.openlibrary.org/b/id/11024786-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11024786-M.jpg"
     },
     {
      "title": "The Feynman Lectures on Physics",
@@ -3319,7 +3591,8 @@
      "source": "https://covers.openlibrary.org/b/id/582109-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/582109-M.jpg"
     },
     {
      "title": "Surely You're Joking, Mr. Feynman!",
@@ -3331,7 +3604,8 @@
      "source": "https://covers.openlibrary.org/b/id/9274698-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9274698-M.jpg"
     },
     {
      "title": "Silent Spring",
@@ -3343,7 +3617,8 @@
      "source": "https://covers.openlibrary.org/b/id/3825693-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/3825693-M.jpg"
     },
     {
      "title": "The Sixth Extinction",
@@ -3355,7 +3630,8 @@
      "source": "https://covers.openlibrary.org/b/id/7910870-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7910870-M.jpg"
     },
     {
      "title": "The Uninhabitable Earth",
@@ -3367,7 +3643,8 @@
      "source": "https://covers.openlibrary.org/b/id/8801133-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8801133-M.jpg"
     },
     {
      "title": "A Sand County Almanac",
@@ -3379,7 +3656,8 @@
      "source": "https://covers.openlibrary.org/b/id/10934389-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10934389-M.jpg"
     },
     {
      "title": "The Diversity of Life",
@@ -3391,7 +3669,8 @@
      "source": "https://covers.openlibrary.org/b/id/3995304-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/3995304-M.jpg"
     },
     {
      "title": "Why Evolution Is True",
@@ -3403,7 +3682,8 @@
      "source": "https://covers.openlibrary.org/b/id/5549166-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5549166-M.jpg"
     },
     {
      "title": "Your Inner Fish",
@@ -3415,7 +3695,8 @@
      "source": "https://covers.openlibrary.org/b/id/4609000-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4609000-M.jpg"
     },
     {
      "title": "Life Ascending",
@@ -3427,7 +3708,8 @@
      "source": "https://covers.openlibrary.org/b/id/6458772-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6458772-M.jpg"
     },
     {
      "title": "I Contain Multitudes",
@@ -3439,7 +3721,8 @@
      "source": "https://covers.openlibrary.org/b/id/8085300-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8085300-M.jpg"
     },
     {
      "title": "An Immense World",
@@ -3451,7 +3734,8 @@
      "source": "https://covers.openlibrary.org/b/id/12835209-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12835209-M.jpg"
     },
     {
      "title": "The Hidden Life of Trees",
@@ -3463,7 +3747,8 @@
      "source": "https://covers.openlibrary.org/b/id/15144749-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15144749-M.jpg"
     },
     {
      "title": "Entangled Life",
@@ -3475,7 +3760,8 @@
      "source": "https://covers.openlibrary.org/b/id/10152882-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10152882-M.jpg"
     },
     {
      "title": "Braiding Sweetgrass",
@@ -3487,7 +3773,8 @@
      "source": "https://covers.openlibrary.org/b/id/7281575-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7281575-M.jpg"
     },
     {
      "title": "Lab Girl",
@@ -3499,7 +3786,8 @@
      "source": "https://covers.openlibrary.org/b/id/10661689-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10661689-M.jpg"
     },
     {
      "title": "Godel, Escher, Bach",
@@ -3511,7 +3799,8 @@
      "source": "https://covers.openlibrary.org/b/id/14368453-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14368453-M.jpg"
     },
     {
      "title": "The Information",
@@ -3523,7 +3812,8 @@
      "source": "https://covers.openlibrary.org/b/id/6699475-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6699475-M.jpg"
     },
     {
      "title": "Chaos",
@@ -3535,7 +3825,8 @@
      "source": "https://covers.openlibrary.org/b/id/94249-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/94249-M.jpg"
     },
     {
      "title": "The Code Book",
@@ -3547,7 +3838,8 @@
      "source": "https://covers.openlibrary.org/b/id/8231826-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8231826-M.jpg"
     },
     {
      "title": "Fermat's Enigma",
@@ -3559,7 +3851,8 @@
      "source": "https://covers.openlibrary.org/b/id/15516812-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15516812-M.jpg"
     },
     {
      "title": "Flatland",
@@ -3571,7 +3864,8 @@
      "source": "https://covers.openlibrary.org/b/id/10069547-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10069547-M.jpg"
     },
     {
      "title": "The Elements",
@@ -3583,7 +3877,8 @@
      "source": "https://covers.openlibrary.org/b/id/1736063-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/1736063-M.jpg"
     },
     {
      "title": "Relativity",
@@ -3595,7 +3890,8 @@
      "source": "https://covers.openlibrary.org/b/id/15220160-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15220160-M.jpg"
     },
     {
      "title": "The Evolution of Physics",
@@ -3607,7 +3903,8 @@
      "source": "https://covers.openlibrary.org/b/id/5407928-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5407928-M.jpg"
     },
     {
      "title": "The Soul of an Octopus",
@@ -3619,7 +3916,8 @@
      "source": "https://covers.openlibrary.org/b/id/10665428-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10665428-M.jpg"
     },
     {
      "title": "The Man Who Mistook His Wife for a Hat",
@@ -3631,7 +3929,8 @@
      "source": "https://covers.openlibrary.org/b/id/6986188-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6986188-M.jpg"
     },
     {
      "title": "Musicophilia",
@@ -3643,7 +3942,8 @@
      "source": "https://covers.openlibrary.org/b/id/9261340-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9261340-M.jpg"
     }
    ]
   },
@@ -3662,7 +3962,8 @@
      "source": "https://covers.openlibrary.org/b/id/11203708-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11203708-M.jpg"
     },
     {
      "title": "Thinking, Fast and Slow",
@@ -3674,7 +3975,8 @@
      "source": "https://covers.openlibrary.org/b/id/13290711-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13290711-M.jpg"
     },
     {
      "title": "Influence",
@@ -3686,7 +3988,8 @@
      "source": "https://covers.openlibrary.org/b/id/431011-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/431011-M.jpg"
     },
     {
      "title": "The Body Keeps the Score",
@@ -3698,7 +4001,8 @@
      "source": "https://covers.openlibrary.org/b/id/8315367-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8315367-M.jpg"
     },
     {
      "title": "Trauma and Recovery",
@@ -3710,7 +4014,8 @@
      "source": "https://covers.openlibrary.org/b/id/3975061-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/3975061-M.jpg"
     },
     {
      "title": "Attached",
@@ -3722,7 +4027,8 @@
      "source": "https://covers.openlibrary.org/b/id/8620497-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8620497-M.jpg"
     },
     {
      "title": "Nonviolent Communication",
@@ -3734,7 +4040,8 @@
      "source": "https://covers.openlibrary.org/b/id/940686-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/940686-M.jpg"
     },
     {
      "title": "The Seven Principles for Making Marriage Work",
@@ -3746,7 +4053,8 @@
      "source": "https://covers.openlibrary.org/b/id/390037-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/390037-M.jpg"
     },
     {
      "title": "Hold Me Tight",
@@ -3758,7 +4066,8 @@
      "source": "https://covers.openlibrary.org/b/id/2379203-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/2379203-M.jpg"
     },
     {
      "title": "Mating in Captivity",
@@ -3770,7 +4079,8 @@
      "source": "https://covers.openlibrary.org/b/id/46486-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/46486-M.jpg"
     },
     {
      "title": "Quiet",
@@ -3782,7 +4092,8 @@
      "source": "https://covers.openlibrary.org/b/id/7079753-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7079753-M.jpg"
     },
     {
      "title": "Grit",
@@ -3794,7 +4105,8 @@
      "source": "https://covers.openlibrary.org/b/id/7438753-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7438753-M.jpg"
     },
     {
      "title": "Mindset",
@@ -3806,7 +4118,8 @@
      "source": "https://covers.openlibrary.org/b/id/746414-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/746414-M.jpg"
     },
     {
      "title": "Flow",
@@ -3818,7 +4131,8 @@
      "source": "https://covers.openlibrary.org/b/id/11041932-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11041932-M.jpg"
     },
     {
      "title": "The Happiness Hypothesis",
@@ -3830,7 +4144,8 @@
      "source": "https://covers.openlibrary.org/b/id/298622-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/298622-M.jpg"
     },
     {
      "title": "The Righteous Mind",
@@ -3842,7 +4157,8 @@
      "source": "https://covers.openlibrary.org/b/id/7256782-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7256782-M.jpg"
     },
     {
      "title": "Stumbling on Happiness",
@@ -3854,7 +4170,8 @@
      "source": "https://covers.openlibrary.org/b/id/6803663-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6803663-M.jpg"
     },
     {
      "title": "Predictably Irrational",
@@ -3866,7 +4183,8 @@
      "source": "https://covers.openlibrary.org/b/id/2314080-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/2314080-M.jpg"
     },
     {
      "title": "Nudge",
@@ -3878,7 +4196,8 @@
      "source": "https://covers.openlibrary.org/b/id/6402116-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6402116-M.jpg"
     },
     {
      "title": "The Paradox of Choice",
@@ -3890,7 +4209,8 @@
      "source": "https://covers.openlibrary.org/b/id/20382-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/20382-M.jpg"
     },
     {
      "title": "Drive",
@@ -3902,7 +4222,8 @@
      "source": "https://covers.openlibrary.org/b/id/6404786-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6404786-M.jpg"
     },
     {
      "title": "Emotional Intelligence",
@@ -3914,7 +4235,8 @@
      "source": "https://covers.openlibrary.org/b/id/1359485-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/1359485-M.jpg"
     },
     {
      "title": "The Power of Habit",
@@ -3926,7 +4248,8 @@
      "source": "https://covers.openlibrary.org/b/id/9078085-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9078085-M.jpg"
     },
     {
      "title": "Atomic Habits",
@@ -3938,7 +4261,8 @@
      "source": "https://covers.openlibrary.org/b/id/12539702-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12539702-M.jpg"
     },
     {
      "title": "Tiny Habits",
@@ -3950,7 +4274,8 @@
      "source": "https://covers.openlibrary.org/b/id/9261174-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9261174-M.jpg"
     },
     {
      "title": "Why We Sleep",
@@ -3962,7 +4287,8 @@
      "source": "https://covers.openlibrary.org/b/id/8814155-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8814155-M.jpg"
     },
     {
      "title": "Full Catastrophe Living",
@@ -3974,7 +4300,8 @@
      "source": "https://covers.openlibrary.org/b/id/10829194-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10829194-M.jpg"
     },
     {
      "title": "Radical Acceptance",
@@ -3986,7 +4313,8 @@
      "source": "https://covers.openlibrary.org/b/id/7020283-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7020283-M.jpg"
     },
     {
      "title": "Self-Compassion",
@@ -3998,7 +4326,8 @@
      "source": "https://covers.openlibrary.org/b/id/15775398-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15775398-M.jpg"
     },
     {
      "title": "The Gifts of Imperfection",
@@ -4010,7 +4339,8 @@
      "source": "https://covers.openlibrary.org/b/id/7237826-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7237826-M.jpg"
     },
     {
      "title": "Daring Greatly",
@@ -4022,7 +4352,8 @@
      "source": "https://covers.openlibrary.org/b/id/7367250-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7367250-M.jpg"
     },
     {
      "title": "The Drama of the Gifted Child",
@@ -4034,7 +4365,8 @@
      "source": "https://covers.openlibrary.org/b/id/13297910-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13297910-M.jpg"
     },
     {
      "title": "Adult Children of Emotionally Immature Parents",
@@ -4046,7 +4378,8 @@
      "source": "https://covers.openlibrary.org/b/id/11301956-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11301956-M.jpg"
     },
     {
      "title": "It Didn't Start with You",
@@ -4058,7 +4391,8 @@
      "source": "https://covers.openlibrary.org/b/id/15643997-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15643997-M.jpg"
     },
     {
      "title": "Waking the Tiger",
@@ -4070,7 +4404,8 @@
      "source": "https://covers.openlibrary.org/b/id/777388-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/777388-M.jpg"
     },
     {
      "title": "The Boy Who Was Raised as a Dog",
@@ -4082,7 +4417,8 @@
      "source": "https://covers.openlibrary.org/b/id/12511114-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12511114-M.jpg"
     },
     {
      "title": "Lost Connections",
@@ -4094,7 +4430,8 @@
      "source": "https://covers.openlibrary.org/b/id/8838533-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8838533-M.jpg"
     },
     {
      "title": "Maybe You Should Talk to Someone",
@@ -4106,7 +4443,8 @@
      "source": "https://covers.openlibrary.org/b/id/8596019-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8596019-M.jpg"
     },
     {
      "title": "Games People Play",
@@ -4118,7 +4456,8 @@
      "source": "https://covers.openlibrary.org/b/id/8281189-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8281189-M.jpg"
     },
     {
      "title": "Man and His Symbols",
@@ -4130,7 +4469,8 @@
      "source": "https://covers.openlibrary.org/b/id/6534585-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6534585-M.jpg"
     },
     {
      "title": "Memories, Dreams, Reflections",
@@ -4142,7 +4482,8 @@
      "source": "https://covers.openlibrary.org/b/id/6364-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6364-M.jpg"
     },
     {
      "title": "The Interpretation of Dreams",
@@ -4154,7 +4495,8 @@
      "source": "https://covers.openlibrary.org/b/id/10691217-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10691217-M.jpg"
     },
     {
      "title": "Civilization and Its Discontents",
@@ -4166,7 +4508,8 @@
      "source": "https://covers.openlibrary.org/b/id/13158947-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13158947-M.jpg"
     },
     {
      "title": "Obedience to Authority",
@@ -4178,7 +4521,8 @@
      "source": "https://covers.openlibrary.org/b/id/723208-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/723208-M.jpg"
     },
     {
      "title": "The Lucifer Effect",
@@ -4190,7 +4534,8 @@
      "source": "https://covers.openlibrary.org/b/id/1538373-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/1538373-M.jpg"
     },
     {
      "title": "The Invisible Gorilla",
@@ -4202,7 +4547,8 @@
      "source": "https://covers.openlibrary.org/b/id/8665878-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8665878-M.jpg"
     },
     {
      "title": "Behave",
@@ -4214,7 +4560,8 @@
      "source": "https://covers.openlibrary.org/b/id/8814831-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8814831-M.jpg"
     },
     {
      "title": "Why Zebras Don't Get Ulcers",
@@ -4226,7 +4573,8 @@
      "source": "https://covers.openlibrary.org/b/id/12493377-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12493377-M.jpg"
     },
     {
      "title": "The Blank Slate",
@@ -4238,7 +4586,8 @@
      "source": "https://covers.openlibrary.org/b/id/100207-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/100207-M.jpg"
     },
     {
      "title": "Incognito",
@@ -4250,7 +4599,8 @@
      "source": "https://covers.openlibrary.org/b/id/7891426-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7891426-M.jpg"
     }
    ]
   },
@@ -4269,7 +4619,8 @@
      "source": "https://covers.openlibrary.org/b/id/13314878-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13314878-M.jpg"
     },
     {
      "title": "Think and Grow Rich",
@@ -4281,7 +4632,8 @@
      "source": "https://covers.openlibrary.org/b/id/14542536-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14542536-M.jpg"
     },
     {
      "title": "The Richest Man in Babylon",
@@ -4293,7 +4645,8 @@
      "source": "https://covers.openlibrary.org/b/id/10491331-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10491331-M.jpg"
     },
     {
      "title": "As a Man Thinketh",
@@ -4305,7 +4658,8 @@
      "source": "https://covers.openlibrary.org/b/id/6268048-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6268048-M.jpg"
     },
     {
      "title": "The 7 Habits of Highly Effective People",
@@ -4317,7 +4671,8 @@
      "source": "https://covers.openlibrary.org/b/id/10858579-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10858579-M.jpg"
     },
     {
      "title": "Getting Things Done",
@@ -4329,7 +4684,8 @@
      "source": "https://covers.openlibrary.org/b/id/109288-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/109288-M.jpg"
     },
     {
      "title": "Deep Work",
@@ -4341,7 +4697,8 @@
      "source": "https://covers.openlibrary.org/b/id/7988607-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7988607-M.jpg"
     },
     {
      "title": "Digital Minimalism",
@@ -4353,7 +4710,8 @@
      "source": "https://covers.openlibrary.org/b/id/8507540-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8507540-M.jpg"
     },
     {
      "title": "Essentialism",
@@ -4365,7 +4723,8 @@
      "source": "https://covers.openlibrary.org/b/id/7285986-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7285986-M.jpg"
     },
     {
      "title": "The One Thing",
@@ -4377,7 +4736,8 @@
      "source": "https://covers.openlibrary.org/b/id/8757842-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8757842-M.jpg"
     },
     {
      "title": "Eat That Frog!",
@@ -4389,7 +4749,8 @@
      "source": "https://covers.openlibrary.org/b/id/847534-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/847534-M.jpg"
     },
     {
      "title": "The Compound Effect",
@@ -4401,7 +4762,8 @@
      "source": "https://covers.openlibrary.org/b/id/7115046-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7115046-M.jpg"
     },
     {
      "title": "The Slight Edge",
@@ -4413,7 +4775,8 @@
      "source": "https://covers.openlibrary.org/b/id/7285715-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7285715-M.jpg"
     },
     {
      "title": "The 5 AM Club",
@@ -4425,7 +4788,8 @@
      "source": "https://covers.openlibrary.org/b/id/10326643-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10326643-M.jpg"
     },
     {
      "title": "The Monk Who Sold His Ferrari",
@@ -4437,7 +4801,8 @@
      "source": "https://covers.openlibrary.org/b/id/48817-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/48817-M.jpg"
     },
     {
      "title": "The Four Agreements",
@@ -4449,7 +4814,8 @@
      "source": "https://covers.openlibrary.org/b/id/924521-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/924521-M.jpg"
     },
     {
      "title": "The Power of Now",
@@ -4461,7 +4827,8 @@
      "source": "https://covers.openlibrary.org/b/id/551262-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/551262-M.jpg"
     },
     {
      "title": "A New Earth",
@@ -4473,7 +4840,8 @@
      "source": "https://covers.openlibrary.org/b/id/10858608-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10858608-M.jpg"
     },
     {
      "title": "The Untethered Soul",
@@ -4485,7 +4853,8 @@
      "source": "https://covers.openlibrary.org/b/id/10630553-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10630553-M.jpg"
     },
     {
      "title": "Tuesdays with Morrie",
@@ -4497,7 +4866,8 @@
      "source": "https://covers.openlibrary.org/b/id/12560417-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12560417-M.jpg"
     },
     {
      "title": "The Last Lecture",
@@ -4509,7 +4879,8 @@
      "source": "https://covers.openlibrary.org/b/id/6423395-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6423395-M.jpg"
     },
     {
      "title": "When Breath Becomes Air",
@@ -4521,7 +4892,8 @@
      "source": "https://covers.openlibrary.org/b/id/11463139-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11463139-M.jpg"
     },
     {
      "title": "Ikigai",
@@ -4533,7 +4905,8 @@
      "source": "https://covers.openlibrary.org/b/id/11300391-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11300391-M.jpg"
     },
     {
      "title": "The Life-Changing Magic of Tidying Up",
@@ -4545,7 +4918,8 @@
      "source": "https://covers.openlibrary.org/b/id/7367218-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7367218-M.jpg"
     },
     {
      "title": "Can't Hurt Me",
@@ -4557,7 +4931,8 @@
      "source": "https://covers.openlibrary.org/b/id/15770529-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15770529-M.jpg"
     },
     {
      "title": "Extreme Ownership",
@@ -4569,7 +4944,8 @@
      "source": "https://covers.openlibrary.org/b/id/12835042-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12835042-M.jpg"
     },
     {
      "title": "The Obstacle Is the Way",
@@ -4581,7 +4957,8 @@
      "source": "https://covers.openlibrary.org/b/id/14428233-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14428233-M.jpg"
     },
     {
      "title": "Ego Is the Enemy",
@@ -4593,7 +4970,8 @@
      "source": "https://covers.openlibrary.org/b/id/12447129-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12447129-M.jpg"
     },
     {
      "title": "The Daily Stoic",
@@ -4605,7 +4983,8 @@
      "source": "https://covers.openlibrary.org/b/id/13098570-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13098570-M.jpg"
     },
     {
      "title": "On the Shortness of Life",
@@ -4617,7 +4996,8 @@
      "source": "https://covers.openlibrary.org/b/id/111250-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/111250-M.jpg"
     },
     {
      "title": "The Subtle Art of Not Giving a F*ck",
@@ -4629,7 +5009,8 @@
      "source": "https://covers.openlibrary.org/b/id/8231990-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8231990-M.jpg"
     },
     {
      "title": "12 Rules for Life",
@@ -4641,7 +5022,8 @@
      "source": "https://covers.openlibrary.org/b/id/8131760-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8131760-M.jpg"
     },
     {
      "title": "The Mountain Is You",
@@ -4653,7 +5035,8 @@
      "source": "https://covers.openlibrary.org/b/id/13838236-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13838236-M.jpg"
     },
     {
      "title": "You Are a Badass",
@@ -4665,7 +5048,8 @@
      "source": "https://covers.openlibrary.org/b/id/7436635-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7436635-M.jpg"
     },
     {
      "title": "Rich Dad Poor Dad",
@@ -4677,7 +5061,8 @@
      "source": "https://covers.openlibrary.org/b/id/8315302-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8315302-M.jpg"
     },
     {
      "title": "The Psychology of Money",
@@ -4689,7 +5074,8 @@
      "source": "https://covers.openlibrary.org/b/id/15218642-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15218642-M.jpg"
     },
     {
      "title": "I Will Teach You to Be Rich",
@@ -4701,7 +5087,8 @@
      "source": "https://covers.openlibrary.org/b/id/6305971-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6305971-M.jpg"
     },
     {
      "title": "The Millionaire Next Door",
@@ -4713,7 +5100,8 @@
      "source": "https://covers.openlibrary.org/b/id/797467-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/797467-M.jpg"
     },
     {
      "title": "The Lean Startup",
@@ -4725,7 +5113,8 @@
      "source": "https://covers.openlibrary.org/b/id/7104760-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7104760-M.jpg"
     },
     {
      "title": "Zero to One",
@@ -4737,7 +5126,8 @@
      "source": "https://covers.openlibrary.org/b/id/9002334-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9002334-M.jpg"
     },
     {
      "title": "Shoe Dog",
@@ -4749,7 +5139,8 @@
      "source": "https://covers.openlibrary.org/b/id/8858487-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8858487-M.jpg"
     },
     {
      "title": "Steve Jobs",
@@ -4761,7 +5152,8 @@
      "source": "https://covers.openlibrary.org/b/id/12374726-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12374726-M.jpg"
     },
     {
      "title": "Principles",
@@ -4773,7 +5165,8 @@
      "source": "https://covers.openlibrary.org/b/id/8315355-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8315355-M.jpg"
     },
     {
      "title": "The Almanack of Naval Ravikant",
@@ -4785,7 +5178,8 @@
      "source": "https://covers.openlibrary.org/b/id/10449931-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/10449931-M.jpg"
     },
     {
      "title": "Tools of Titans",
@@ -4797,7 +5191,8 @@
      "source": "https://covers.openlibrary.org/b/id/7902475-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7902475-M.jpg"
     },
     {
      "title": "The 4-Hour Workweek",
@@ -4809,7 +5204,8 @@
      "source": "https://covers.openlibrary.org/b/id/539652-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/539652-M.jpg"
     },
     {
      "title": "Make Your Bed",
@@ -4821,7 +5217,8 @@
      "source": "https://covers.openlibrary.org/b/id/7984714-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7984714-M.jpg"
     },
     {
      "title": "Steal Like an Artist",
@@ -4833,7 +5230,8 @@
      "source": "https://covers.openlibrary.org/b/id/7244512-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7244512-M.jpg"
     },
     {
      "title": "The War of Art",
@@ -4845,7 +5243,8 @@
      "source": "https://covers.openlibrary.org/b/id/288439-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/288439-M.jpg"
     },
     {
      "title": "Big Magic",
@@ -4857,7 +5256,8 @@
      "source": "https://covers.openlibrary.org/b/id/7434843-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7434843-M.jpg"
     }
    ]
   },
@@ -4876,7 +5276,8 @@
      "source": "https://covers.openlibrary.org/b/id/7322234-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7322234-M.jpg"
     },
     {
      "title": "Sahih Muslim",
@@ -4888,7 +5289,8 @@
      "source": "https://covers.openlibrary.org/b/id/13190105-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13190105-M.jpg"
     },
     {
      "title": "Riyad as-Salihin",
@@ -4900,7 +5302,8 @@
      "source": "https://covers.openlibrary.org/b/id/4459641-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4459641-M.jpg"
     },
     {
      "title": "The Forty Hadith",
@@ -4912,7 +5315,8 @@
      "source": "https://covers.openlibrary.org/b/id/14692887-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14692887-M.jpg"
     },
     {
      "title": "Tafsir Ibn Kathir",
@@ -4924,7 +5328,8 @@
      "source": "https://covers.openlibrary.org/b/id/13164927-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13164927-M.jpg"
     },
     {
      "title": "The Sealed Nectar",
@@ -4936,7 +5341,8 @@
      "source": "https://covers.openlibrary.org/b/id/7319046-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7319046-M.jpg"
     },
     {
      "title": "Fiqh us-Sunnah",
@@ -4948,7 +5354,8 @@
      "source": "https://covers.openlibrary.org/b/id/15269857-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/15269857-M.jpg"
     },
     {
      "title": "The Revival of the Religious Sciences",
@@ -4960,7 +5367,8 @@
      "source": "https://covers.openlibrary.org/b/id/4207981-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4207981-M.jpg"
     },
     {
      "title": "The Alchemy of Happiness",
@@ -4972,7 +5380,8 @@
      "source": "https://covers.openlibrary.org/b/id/13461743-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/13461743-M.jpg"
     },
     {
      "title": "Deliverance from Error",
@@ -4984,7 +5393,8 @@
      "source": "https://covers.openlibrary.org/b/id/5506874-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5506874-M.jpg"
     },
     {
      "title": "The Book of Assistance",
@@ -4996,7 +5406,8 @@
      "source": "https://covers.openlibrary.org/b/id/935329-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/935329-M.jpg"
     },
     {
      "title": "Don't Be Sad",
@@ -5008,7 +5419,8 @@
      "source": "https://covers.openlibrary.org/b/id/14459889-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14459889-M.jpg"
     },
     {
      "title": "The Ideal Muslim",
@@ -5020,7 +5432,8 @@
      "source": "https://covers.openlibrary.org/b/id/9209566-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9209566-M.jpg"
     },
     {
      "title": "Towards Understanding Islam",
@@ -5032,7 +5445,8 @@
      "source": "https://covers.openlibrary.org/b/id/12825828-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12825828-M.jpg"
     },
     {
      "title": "Milestones",
@@ -5044,7 +5458,8 @@
      "source": "https://covers.openlibrary.org/b/id/4837687-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4837687-M.jpg"
     },
     {
      "title": "Islam Between East and West",
@@ -5056,7 +5471,8 @@
      "source": "https://covers.openlibrary.org/b/id/7320949-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7320949-M.jpg"
     },
     {
      "title": "The Road to Mecca",
@@ -5068,7 +5484,8 @@
      "source": "https://covers.openlibrary.org/b/id/935316-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/935316-M.jpg"
     },
     {
      "title": "The Autobiography of Malcolm X",
@@ -5080,7 +5497,8 @@
      "source": "https://covers.openlibrary.org/b/id/14875135-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/14875135-M.jpg"
     },
     {
      "title": "A History of God",
@@ -5092,7 +5510,8 @@
      "source": "https://covers.openlibrary.org/b/id/208092-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/208092-M.jpg"
     },
     {
      "title": "Islam: A Short History",
@@ -5104,7 +5523,8 @@
      "source": "https://covers.openlibrary.org/b/id/128331-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/128331-M.jpg"
     },
     {
      "title": "Muhammad: A Prophet for Our Time",
@@ -5116,7 +5536,8 @@
      "source": "https://covers.openlibrary.org/b/id/8571558-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8571558-M.jpg"
     },
     {
      "title": "The Varieties of Religious Experience",
@@ -5128,7 +5549,8 @@
      "source": "https://covers.openlibrary.org/b/id/2415434-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/2415434-M.jpg"
     },
     {
      "title": "The Sacred and the Profane",
@@ -5140,7 +5562,8 @@
      "source": "https://covers.openlibrary.org/b/id/966779-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/966779-M.jpg"
     },
     {
      "title": "The Hero with a Thousand Faces",
@@ -5152,7 +5575,8 @@
      "source": "https://covers.openlibrary.org/b/id/443668-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/443668-M.jpg"
     },
     {
      "title": "The Power of Myth",
@@ -5164,7 +5588,8 @@
      "source": "https://covers.openlibrary.org/b/id/240505-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/240505-M.jpg"
     },
     {
      "title": "The Golden Bough",
@@ -5176,7 +5601,8 @@
      "source": "https://covers.openlibrary.org/b/id/8876695-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8876695-M.jpg"
     },
     {
      "title": "I and Thou",
@@ -5188,7 +5614,8 @@
      "source": "https://covers.openlibrary.org/b/id/593620-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/593620-M.jpg"
     },
     {
      "title": "The Conference of the Birds",
@@ -5200,7 +5627,8 @@
      "source": "https://covers.openlibrary.org/b/id/9251720-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9251720-M.jpg"
     },
     {
      "title": "The Gulistan",
@@ -5212,7 +5640,8 @@
      "source": "https://covers.openlibrary.org/b/id/12558905-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/12558905-M.jpg"
     },
     {
      "title": "Tao Te Ching",
@@ -5224,7 +5653,8 @@
      "source": "https://covers.openlibrary.org/b/id/662232-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/662232-M.jpg"
     },
     {
      "title": "The Analects",
@@ -5236,7 +5666,8 @@
      "source": "https://covers.openlibrary.org/b/id/309002-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/309002-M.jpg"
     },
     {
      "title": "The Dhammapada",
@@ -5248,7 +5679,8 @@
      "source": "https://covers.openlibrary.org/b/id/8373531-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8373531-M.jpg"
     },
     {
      "title": "Zen Mind, Beginner's Mind",
@@ -5260,7 +5692,8 @@
      "source": "https://covers.openlibrary.org/b/id/7025011-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/7025011-M.jpg"
     },
     {
      "title": "The Miracle of Mindfulness",
@@ -5272,7 +5705,8 @@
      "source": "https://covers.openlibrary.org/b/id/8262944-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8262944-M.jpg"
     },
     {
      "title": "Peace Is Every Step",
@@ -5284,7 +5718,8 @@
      "source": "https://covers.openlibrary.org/b/id/369473-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/369473-M.jpg"
     },
     {
      "title": "When Things Fall Apart",
@@ -5296,7 +5731,8 @@
      "source": "https://covers.openlibrary.org/b/id/817114-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/817114-M.jpg"
     },
     {
      "title": "Siddhartha",
@@ -5308,7 +5744,8 @@
      "source": "https://covers.openlibrary.org/b/id/6562535-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6562535-M.jpg"
     },
     {
      "title": "The Bhagavad Gita",
@@ -5320,7 +5757,8 @@
      "source": "https://covers.openlibrary.org/b/id/11157767-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/11157767-M.jpg"
     },
     {
      "title": "The Upanishads",
@@ -5332,7 +5770,8 @@
      "source": "https://covers.openlibrary.org/b/id/9437671-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9437671-M.jpg"
     },
     {
      "title": "Autobiography of a Yogi",
@@ -5344,7 +5783,8 @@
      "source": "https://covers.openlibrary.org/b/id/805448-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/805448-M.jpg"
     },
     {
      "title": "Confessions",
@@ -5356,7 +5796,8 @@
      "source": "https://covers.openlibrary.org/b/id/9022521-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9022521-M.jpg"
     },
     {
      "title": "The City of God",
@@ -5368,7 +5809,8 @@
      "source": "https://covers.openlibrary.org/b/id/1281085-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/1281085-M.jpg"
     },
     {
      "title": "Summa Theologica",
@@ -5380,7 +5822,8 @@
      "source": "https://covers.openlibrary.org/b/id/8236222-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8236222-M.jpg"
     },
     {
      "title": "The Imitation of Christ",
@@ -5392,7 +5835,8 @@
      "source": "https://covers.openlibrary.org/b/id/5954136-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/5954136-M.jpg"
     },
     {
      "title": "The Pilgrim's Progress",
@@ -5404,7 +5848,8 @@
      "source": "https://covers.openlibrary.org/b/id/8229224-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/8229224-M.jpg"
     },
     {
      "title": "Mere Christianity",
@@ -5416,7 +5861,8 @@
      "source": "https://covers.openlibrary.org/b/id/6538891-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6538891-M.jpg"
     },
     {
      "title": "The Screwtape Letters",
@@ -5428,7 +5874,8 @@
      "source": "https://covers.openlibrary.org/b/id/9779-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9779-M.jpg"
     },
     {
      "title": "Orthodoxy",
@@ -5440,7 +5887,8 @@
      "source": "https://covers.openlibrary.org/b/id/6268135-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/6268135-M.jpg"
     },
     {
      "title": "The Cost of Discipleship",
@@ -5452,7 +5900,8 @@
      "source": "https://covers.openlibrary.org/b/id/9367679-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/9367679-M.jpg"
     },
     {
      "title": "The Denial of Death",
@@ -5464,7 +5913,8 @@
      "source": "https://covers.openlibrary.org/b/id/4506134-L.jpg",
      "status": "نفدت الكمية",
      "available": false,
-     "price": 0
+     "price": 0,
+     "cover_url": "https://covers.openlibrary.org/b/id/4506134-M.jpg"
     }
    ]
   }
